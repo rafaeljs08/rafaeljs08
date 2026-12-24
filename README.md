@@ -62,7 +62,7 @@ Também: Django, FastAPI, PostgreSQL, Docker, Linux, GitHub Actions, pytest, Typ
 
 **Sistemas de Informação** · Centro Universitário de Itajubá (FEPI) · 2024 – 2027 · 7º período
 
-**Cursos (Alura):** Arquiteturas RAG com LLMs, embeddings, busca semântica e agentes com LangChain · Automação de fluxos integrando n8n e IA · Copilot Studio: soluções multiagentes · Fundamentos de IA · Python e Inteligência Artificial aplicada · Análise de dados · Pensamento computacional · **[Ver certificados (82h)](https://cursos.alura.com.br/user/rafaeljs08/fullCertificate/cb884b4d6b68b0069e4c93d4c8fcf82d)**
+**Cursos (Alura):** Arquiteturas RAG com LLMs, embeddings, busca semântica e agentes com LangChain · Automação de fluxos integrando n8n e IA · Copilot Studio: soluções multiagentes · Fundamentos de IA · Python e Inteligência Artificial aplicada · Análise de dados · Pensamento computacional · **[Ver certificados](https://cursos.alura.com.br/user/rafaeljs08/fullCertificate/cb884b4d6b68b0069e4c93d4c8fcf82d)**
 
 **Idiomas:** português (nativo), inglês (avançado)
 
