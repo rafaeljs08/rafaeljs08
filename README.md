@@ -8,8 +8,8 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-sobre-dark.svg?v=b98ad43c"><img src="assets/h-sobre-light.svg?v=810f34b5" alt="Sobre" width="830"></picture></h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=6f3f31ea">
-  <img src="assets/about-light.svg?v=d7a0be5a" alt="Sobre mim: software, dados e IA com aplicação prática. Estudante do 6º período de Sistemas de Informação na FEPI e estagiário full stack em sistemas de saúde." width="830">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=11260c6e">
+  <img src="assets/about-light.svg?v=1646b9ae" alt="Sobre mim: software, dados e IA com aplicação prática. Estudante do 7º período de Sistemas de Informação na FEPI e estagiário full stack em sistemas de saúde." width="830">
 </picture>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg?v=87d1a7bd"><img src="assets/flow-light.svg?v=0634bb6b" alt="Pontos dispersos se organizam em barras: dado bruto vira decisão" width="830"></picture></p>
@@ -19,8 +19,9 @@
 - **Estagiando** como desenvolvedor full stack na Support Informática, em sistemas web para a área da saúde
 - **Contribuindo** no [ProLobby](https://github.com/rafaeljs08/ProLobby.com), plataforma de matchmaking competitivo e identidade verificada para EA FC Pro Clubs. Projeto em andamento, desenvolvido em equipe
 - **Construindo** o Skills sem Medo, um site bilíngue (PT/EN) que ensina iniciantes a achar, instalar e revisar skills do Claude Code com segurança
+- **Desenvolvendo** um planejador de treinos, site que organiza a semana conforme a pessoa e os esportes que ela pratica. Em fase de protótipo
 - **Aprofundando:** LangChain, arquiteturas RAG e automação de fluxos com n8n
-- **Cursando:** Sistemas de Informação, 6º período, na FEPI
+- **Cursando:** Sistemas de Informação, 7º período, na FEPI
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-experiencia-dark.svg?v=43af1003"><img src="assets/h-experiencia-light.svg?v=833f4d75" alt="Experiência" width="830"></picture></h2>
 
@@ -28,9 +29,11 @@
 
 Desenvolvimento, manutenção e aprimoramento de sistemas web para gestão hospitalar e clínica, no Sul de Minas Gerais.
 
-- Desenvolvimento e manutenção (corretiva e evolutiva) de aplicações web com PHP e JavaScript
+- Desenvolvimento e manutenção (corretiva e evolutiva) de aplicações web com PHP e JavaScript, como o sistema de protocolos e o Autorizador Web
 - Administração de bancos MySQL: consultas SQL complexas, stored procedures e functions
 - Implementação e consumo de APIs RESTful para integração entre plataformas hospitalares
+- Testes funcionais em homologação, com diagnóstico e priorização de correções
+- Versionamento com Git e GitHub e publicação em servidores Linux com Docker, via SSH e VPN
 - Automação de processos internos e construção de relatórios operacionais (BI)
 - Suporte técnico e troubleshooting em ambiente corporativo de saúde
 
@@ -40,6 +43,7 @@ Desenvolvimento, manutenção e aprimoramento de sistemas web para gestão hospi
 |---|---|---|
 | [ProLobby](https://github.com/rafaeljs08/ProLobby.com) | Matchmaking para jogadores solo de EA FC Pro Clubs: personagem verificado por print, fila por posição e partidas equilibradas por elo, coordenadas pelo Discord. Em andamento, projeto em equipe | Next.js · NestJS · PostgreSQL |
 | Skills sem Medo | Iniciantes travam no medo de instalar skills maliciosas e quase não há material em português. Site estático bilíngue com fichas de skills, selo de revisão por risco e guias de segurança. Em desenvolvimento | Astro · Pagefind |
+| Planejador de Treinos | Quem pratica mais de um esporte tem dificuldade para montar treinos e horários. Site que organiza a semana de cada pessoa, com biblioteca de exercícios em vídeos curtos feitos com personagem 3D próprio. Em desenvolvimento, fase de protótipo | Protótipo web · Python · Blender |
 | [analisador-vendas-marketing](https://github.com/rafaeljs08/analisador-vendas-marketing) | Pequenos varejos têm vendas em planilha, mas sem BI. Envia-se um CSV e recebe-se KPIs, ranking de produtos e sugestões de marketing | Python · Streamlit · Pandas |
 | [crypto-tech](https://github.com/rafaeljs08/crypto-tech) | Acompanhar e comparar criptomoedas em tempo real, em USD ou BRL, com histórico de até 365 dias | Python · Streamlit · Pandas · Matplotlib · CoinGecko |
 
@@ -52,15 +56,15 @@ Desenvolvimento, manutenção e aprimoramento de sistemas web para gestão hospi
 
 <img src="assets/stack.svg?v=eae0f495" alt="Stack: Python, PHP, JavaScript, Java, MySQL, Pandas, Streamlit, n8n, Git, GitHub" width="830">
 
-Também: LangChain e RAG, Copilot Studio, SQL avançado (procedures e functions), APIs REST, HTML/CSS, Matplotlib, Astro.
+Também: Django, FastAPI, PostgreSQL, Docker, Linux, GitHub Actions, pytest, TypeScript (básico), LangChain e RAG, Copilot Studio, SQL avançado (procedures e functions), APIs REST, HTML/CSS, Matplotlib, Astro.
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-formacao-dark.svg?v=8a331925"><img src="assets/h-formacao-light.svg?v=0f455d1e" alt="Formação e cursos" width="830"></picture></h2>
 
-**Sistemas de Informação** · Centro Universitário de Itajubá (FEPI) · 2024 – 2027 · 6º período
+**Sistemas de Informação** · Centro Universitário de Itajubá (FEPI) · 2024 – 2027 · 7º período
 
 **Cursos (Alura):** Arquiteturas RAG com LLMs, embeddings, busca semântica e agentes com LangChain · Automação de fluxos integrando n8n e IA · Copilot Studio: soluções multiagentes · Fundamentos de IA · Python e Inteligência Artificial aplicada · Análise de dados · Pensamento computacional
 
-**Idiomas:** português (nativo), inglês (intermediário)
+**Idiomas:** português (nativo), inglês (avançado)
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contato-dark.svg?v=ba2af2de"><img src="assets/h-contato-light.svg?v=bb81ad40" alt="Contato" width="830"></picture></h2>
 

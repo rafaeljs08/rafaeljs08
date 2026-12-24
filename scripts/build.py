@@ -182,11 +182,11 @@ def contact(t, key, label, text, w):
 def about(t):
     import textwrap
     body = textwrap.wrap(
-        "Estudante do 6º período de Sistemas de Informação na FEPI e estagiário "
+        "Estudante do 7º período de Sistemas de Informação na FEPI e estagiário "
         "full stack em sistemas de saúde. Combino engenharia de software, dados e IA "
         "para automatizar processos e gerar informação útil.", 54)
     facts = [("FOCO", "Dados · IA · Backend"), ("ESTÁGIO", "Full stack · 03/2026"),
-             ("FORMAÇÃO", "SI · FEPI · 6º período")]
+             ("FORMAÇÃO", "SI · FEPI · 7º período")]
     h = 276
     lines = "".join(f'<text class="b" x="36" y="{176 + i * 25}">{esc(l)}</text>' for i, l in enumerate(body))
     rows = ""
@@ -195,7 +195,7 @@ def about(t):
         rows += (f'<text class="k" x="552" y="{y}">{k}</text><text class="f" x="552" y="{y + 30}">{esc(v)}</text>')
         if i < len(facts) - 1:
             rows += f'<line x1="552" y1="{y + 46}" x2="{W - 36}" y2="{y + 46}" stroke="{t["rule"]}"/>'
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" width="{W}" height="{h}" role="img" aria-label="Sobre mim: software, dados e IA com aplicação prática. Foco em dados, IA e backend; estágio full stack desde 03/2026; Sistemas de Informação na FEPI, 6º período.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" width="{W}" height="{h}" role="img" aria-label="Sobre mim: software, dados e IA com aplicação prática. Foco em dados, IA e backend; estágio full stack desde 03/2026; Sistemas de Informação na FEPI, 7º período.">
 <style>
 {accent_css(t)}
 .k{{font:600 12px {MONO};letter-spacing:.14em;fill:{t['muted']}}}
