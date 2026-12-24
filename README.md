@@ -69,7 +69,7 @@ Também: Django, FastAPI, PostgreSQL, Docker, Linux, GitHub Actions, pytest, Typ
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contato-dark.svg?v=ba2af2de"><img src="assets/h-contato-light.svg?v=bb81ad40" alt="Contato" width="830"></picture></h2>
 
 <p>
-<a href="https://www.linkedin.com/in/rafael-junqueira-0228b52b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg?v=5c5afdd7"><img src="assets/contact-linkedin-light.svg?v=2d59733b" alt="LinkedIn: rafael-junqueira" width="258"></picture></a>
+<a href="https://www.linkedin.com/in/rafael-junqueira-de-souza/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg?v=5c5afdd7"><img src="assets/contact-linkedin-light.svg?v=2d59733b" alt="LinkedIn: rafael-junqueira" width="258"></picture></a>
 <a href="mailto:Rafaeljs08@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg?v=6c2d8465"><img src="assets/contact-email-light.svg?v=8ec57395" alt="E-mail: Rafaeljs08@hotmail.com" width="308"></picture></a>
 <a href="https://instagram.com/rafaelljunqueira"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-instagram-dark.svg?v=5c4b7ca5"><img src="assets/contact-instagram-light.svg?v=1cc207a2" alt="Instagram: @rafaelljunqueira" width="258"></picture></a>
 </p>
